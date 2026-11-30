@@ -1,7 +1,7 @@
 ![image](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abiek12&theme=highcontrast) 
 
 [![](https://visitcount.itsvg.in/api?id=abiek12&icon=5&color=9)](https://visitcount.itsvg.in) 
-### **About me**
+### **About me** 
 
 `Passionate self-taught engineer, full-stack developer specializing in building scalable backend systems, designing robust database architectures, and automating infrastructure using modern DevOps practices.`
 
