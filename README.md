@@ -7,9 +7,9 @@
 
 - `🌐 Portfolio:` https://abhishekpp.site
 
-- `📫 Reach me:` abhishekkanichery@gmail.com 
-
 - `📄 Know about my experiences:` [Resume](https://drive.google.com/file/d/1_DN2gmk0eHs9UtMGWYx5CxAgtbIaZAmt/view?usp=sharing)
+
+- `📫 Reach me:` abhishekkanichery@gmail.com 
 ### **Languages used**
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,python,java,c&theme=dark&perline=10)](https://skillicons.dev)
